@@ -1,0 +1,13 @@
+# Python virtual environment - don't upload this
+venv/
+
+# Generated database - rebuilt by the pipeline
+data/processed/sales_ops.db
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Windows junk
+Thumbs.db
+desktop.ini
